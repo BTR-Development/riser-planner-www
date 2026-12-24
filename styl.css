@@ -6,7 +6,7 @@ main, header, footer { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
 header { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; padding-top: 1.25rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
 header img { width: 2.75rem; height: 2.75rem; border-radius: 0.65rem; }
 header strong { margin-right: auto; font-size: 1.1875rem; }
-@media (max-width: 30rem) { header { gap: 0.5rem 0.875rem; font-size: 1rem; } header img { width: 2.25rem; height: 2.25rem; } header strong { font-size: 1.0625rem; } }
+@media (max-width: 30rem) { header { gap: 0.5rem 1.25rem; font-size: 1rem; } header img { width: 2.25rem; height: 2.25rem; } header strong { flex-basis: calc(100% - 4rem); font-size: 1.0625rem; } }
 a { color: var(--link); text-underline-offset: 0.15em; }
 h1 { font-size: clamp(1.75rem, 5vw, 2.375rem); line-height: 1.15; letter-spacing: -0.015em; margin: 2.25rem 0 0.5rem; text-wrap: balance; }
 h2 { font-size: 1.375rem; line-height: 1.25; margin: 2.5rem 0 0.5rem; }
